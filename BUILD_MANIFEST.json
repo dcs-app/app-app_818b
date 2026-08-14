@@ -1,0 +1,98 @@
+{
+  "brand": {
+    "name": "Haveli Restaurant 3",
+    "tagline": "Authentic Haryanvi flavours — warm dining in Karnal",
+    "industry": "restaurant",
+    "tone": "warm"
+  },
+  "archetype": "HOSPITALITY",
+  "design_tokens": {
+    "font_serif": "'Fraunces', 'Cormorant', 'Playfair Display', serif",
+    "font_sans": "'Inter', system-ui, sans-serif",
+    "color_bg": "#FAF7F2",
+    "color_surface": "#FFFFFF",
+    "color_text_primary": "#1F1611",
+    "color_text_secondary": "#6B5D52",
+    "color_accent": "#B8860B",
+    "color_border": "rgba(31,22,17,0.1)",
+    "color_header_bg": "rgba(250,247,242,0.94)",
+    "color_footer_bg": "#1F1611",
+    "radius_sm": "6px",
+    "radius_md": "12px",
+    "radius_lg": "32px",
+    "shadow_sm": "0 2px 8px rgba(31,22,17,0.06)",
+    "shadow_md": "0 12px 36px rgba(31,22,17,0.1)",
+    "max_content_width": "1200px"
+  },
+  "pages_built": [
+    "index",
+    "menu",
+    "reservation",
+    "contact"
+  ],
+  "header_nav": [
+    { "label": "Home", "href": "/index.html" },
+    { "label": "Menu", "href": "/menu.html" },
+    { "label": "Reservation", "href": "/reservation.html" },
+    { "label": "Contact", "href": "/contact.html" }
+  ],
+  "footer_links": {
+    "section_1_title": "Get to Know Us",
+    "section_1_links": [
+      { "label": "About", "href": "/index.html#about" },
+      { "label": "Menu", "href": "/menu.html" },
+      { "label": "Reservation", "href": "/reservation.html" }
+    ],
+    "section_2_title": "Visit",
+    "section_2_links": [
+      { "label": "Hours", "href": "/contact.html#hours" },
+      { "label": "Location", "href": "/contact.html#location" }
+    ],
+    "section_3_title": "Order & Events",
+    "section_3_links": [
+      { "label": "Private Dining", "href": "/reservation.html#private-dining" },
+      { "label": "Gallery", "href": "/index.html#gallery" }
+    ],
+    "section_4_title": null,
+    "section_4_links": null
+  },
+  "canonical_header_html": "<header class='site-header' role='banner' style='background:var(--color-header-bg);'><div class='header-inner'><a href='/index.html' class='brand' aria-label='Haveli Restaurant 3 home'>Haveli Restaurant 3</a><nav class='primary-nav' aria-label='Primary navigation'><a href='/index.html'>Home</a><a href='/menu.html'>Menu</a><a href='/reservation.html'>Reservation</a><a href='/contact.html'>Contact</a></nav><div class='header-cta'><a class='btn btn-primary' href='/reservation.html' aria-label='Reserve a table'>Reserve</a></div></div></header>",
+  "canonical_footer_html": "<footer class='site-footer' role='contentinfo' style='background:var(--color-footer-bg); color:var(--color-surface);'><div class='footer-inner'><div class='footer-top'><div class='footer-brand'><div class='brand-name'>Haveli Restaurant 3</div><div class='brand-tagline'>Authentic Haryanvi flavours — warm dining in Karnal</div></div><nav class='footer-nav' aria-label='Footer navigation'><a href='/menu.html'>Menu</a><a href='/reservation.html'>Reservation</a><a href='/contact.html'>Contact</a></nav></div><div class='footer-columns'><div class='footer-col'><h4>Hours</h4><p id='hours'>Mon–Thu: 11:00 – 23:00<br/>Fri–Sat: 11:00 – 24:00<br/>Sun: 11:00 – 22:00</p></div><div class='footer-col'><h4>Location</h4><p id='location'>[Street Address], Karnal<br/><a href='https://www.google.com/maps/search/?api=1&query=Haveli+Restaurant+3+Karnal' target='_blank' rel='noopener'>View on map</a></p></div><div class='footer-col'><h4>Contact</h4><p>Phone: [PHONE]<br/>Email: <a href='mailto:[EMAIL]'>[EMAIL]</a></p><div class='social-row'><a href='#' aria-label='Instagram' class='social'>📷</a><a href='#' aria-label='Facebook' class='social'>f</a><a href='#' aria-label='X' class='social'>𝕏</a></div></div></div><div class='footer-bottom'><div class='footer-copy'>© 2026 Haveli Restaurant 3. All rights reserved.</div></div></div></footer>",
+  "shared_styles": "<style>:root{ --font-serif: 'Fraunces', 'Cormorant', 'Playfair Display', serif; --font-sans: 'Inter', system-ui, sans-serif; --color-bg: #FAF7F2; --color-surface: #FFFFFF; --color-text-primary: #1F1611; --color-text-secondary: #6B5D52; --color-accent: #B8860B; --color-border: rgba(31,22,17,0.1); --color-header-bg: rgba(250,247,242,0.94); --color-footer-bg: #1F1611; --radius-sm: 6px; --radius-md: 12px; --radius-lg: 32px; --shadow-sm: 0 2px 8px rgba(31,22,17,0.06); --shadow-md: 0 12px 36px rgba(31,22,17,0.1); --max-width: 1200px; }*{box-sizing:border-box;margin:0;padding:0}html,body{height:100%}body{font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--color-text-primary);background:var(--color-bg);-webkit-font-smoothing:antialiased}h1,h2,h3{font-family:var(--font-serif);color:var(--color-text-primary);line-height:1.15}a{color:inherit;text-decoration:none}img{max-width:100%;height:auto;display:block}/* Container */.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}/* Header */.site-header{border-bottom:1px solid var(--color-border);position:sticky;top:0;z-index:40;backdrop-filter:blur(6px)}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;max-width:var(--max-width);margin:0 auto}.brand{font-family:var(--font-serif);font-weight:700;font-size:1.125rem;color:var(--color-text-primary)}.primary-nav{display:flex;gap:18px;align-items:center}.primary-nav a{font-weight:600;color:var(--color-text-secondary);padding:8px 6px;border-radius:6px}.primary-nav a:hover{color:var(--color-text-primary);background:rgba(0,0,0,0.03)}.header-cta .btn{padding:10px 14px;border-radius:10px;font-weight:700}.btn{display:inline-block;background:transparent;border:1px solid transparent;padding:8px 12px;border-radius:8px}.btn-primary{background:var(--color-accent);color:var(--color-surface)}.btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--color-surface)}/* Footer */.site-footer{padding:36px 0;color:var(--color-surface)}.footer-inner{max-width:var(--max-width);margin:0 auto;padding:0 20px}.footer-top{display:flex;flex-direction:column;gap:18px;margin-bottom:18px}.footer-brand .brand-name{font-family:var(--font-serif);font-weight:700;font-size:1.125rem}.footer-nav{display:flex;gap:12px;flex-wrap:wrap}.footer-nav a{color:var(--color-surface);opacity:0.9}.footer-columns{display:flex;gap:28px;justify-content:space-between;margin:20px 0}.footer-col{flex:1;min-width:180px}.footer-col h4{font-family:var(--font-serif);margin-bottom:8px}.social-row{display:flex;gap:8px;margin-top:8px}.social{display:inline-block;padding:6px;background:rgba(255,255,255,0.04);border-radius:6px;color:var(--color-surface)}.footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding-top:14px;margin-top:12px;text-align:center;font-size:0.95rem}.footer-copy{opacity:0.9}/* Utilities */.badge{background:var(--color-accent);color:var(--color-surface);padding:6px 8px;border-radius:999px;font-weight:700}.hero-cta{margin-top:18px}.section{padding:48px 0}.lead{color:var(--color-text-secondary)}@media (max-width:768px){.header-inner{padding:12px 0}.primary-nav{display:none}.footer-columns{flex-direction:column} }</style>",
+  "image_strategy": {
+    "source": "unsplash",
+    "keywords": [
+      "Haryanvi food",
+      "rustic-haveli-dining",
+      "north-indian-curry",
+      "traditional-thali",
+      "chef-tandoor"
+    ],
+    "fallback_color": "#EAE6E0"
+  },
+  "page_constraints": {
+    "max_sections_default": 3,
+    "max_words_default": 400,
+    "specific_overrides": {
+      "index": { "max_sections": 4, "max_words": 600 },
+      "menu": { "max_sections": 3, "max_words": 600, "required_sections": ["veg-mains", "non-veg-mains", "allergens"] },
+      "reservation": { "max_sections": 2, "max_words": 300, "required_sections": ["form", "policy"] },
+      "contact": { "max_sections": 2, "max_words": 200, "required_sections": ["form", "details"] }
+    }
+  },
+  "user_provided": {
+    "name": null,
+    "email": null,
+    "phone": null,
+    "location": "Karnal",
+    "social_handles": null
+  },
+  "social_urls": {
+    "facebook": null,
+    "instagram": null,
+    "twitter": null,
+    "linkedin": null,
+    "youtube": null,
+    "pinterest": null
+  }
+}

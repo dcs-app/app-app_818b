@@ -1,0 +1,113 @@
+/* Mobile‑first responsive tweaks */
+:root {
+  --touch-min: 44px;
+}
+
+/* Ensure tap targets meet minimum size */
+a,
+button,
+[role="button"],
+.nav-link,
+.btn {
+  min-height: var(--touch-min);
+  min-width: var(--touch-min);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Fluid container */
+.container {
+  width: 100%;
+  padding: 0 1rem;
+}
+
+/* Prevent horizontal scroll */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* Breakpoints */
+@media (max-width: 768px) {
+  .header-inner,
+  .footer-inner {
+    padding: 0 1rem;
+  }
+
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-nav-toggle {
+    display: block;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 375px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+  .btn {
+    padding: 0.75rem 1rem;
+  }
+}
+
+@media (max-width: 320px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Bottom navigation for mobile */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: calc(var(--touch-min) + 10px);
+  background: var(--color-footer-bg);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 50;
+}
+
+.bottom-nav a {
+  color: var(--color-surface);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Swipe placeholder – allow vertical scrolling only */
+html {
+  touch-action: pan-y;
+}
+
+/* Pull‑to‑refresh – simple implementation */
+.pull-to-refresh {
+  overscroll-behavior: contain;
+}
+
+/* Ensure images are fluid */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Adjust button sizes for accessibility */
+.btn {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+}
+
+/* Safe‑area inset handling for iOS */
+@supports (padding: env(safe-area-inset-bottom)) {
+  .bottom-nav {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
